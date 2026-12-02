@@ -63,7 +63,7 @@ gh release verify-asset QueryBase-mac-arm64.dmg -R paldyn/QueryBase-releases
 
 ## 제품 약관
 
-QueryBase는 개인과 업무 용도 모두 무료로 쓸 수 있습니다. 설치하거나 사용하면 [최종 사용자 라이선스 계약](EULA.ko.md)([English](EULA.en.md))에 동의하는 것이며, 이 계약은 앱의 **도움말 → 이용약관…**에서도 볼 수 있습니다. 두 언어본이 다르면 한국어본이 우선합니다.
+QueryBase는 개인 학습과 개인 프로젝트 같은 비상업적 용도로 무료로 쓸 수 있습니다. 회사·기관의 업무나 고객을 위한 일 같은 상업적 이용은 PALDYN과 별도의 상업용 라이선스 계약이 필요합니다([support@paldyn.com](mailto:support@paldyn.com)). 이 조건은 2027년 1월 4일(계약 부칙 제12항)부터 적용되며, 그 전까지는 업무 용도도 무료입니다. 설치하거나 사용하면 [최종 사용자 라이선스 계약](EULA.ko.md)([English](EULA.en.md))에 동의하는 것이며, 이 계약은 앱의 **도움말 → 이용약관…**에서도 볼 수 있습니다. 두 언어본이 다르면 한국어본이 우선합니다.
 
 QueryBase는 독점 소프트웨어입니다. 함께 배포하는 오픈 소스 구성 요소의 고지는 앱의 **도움말 → 오픈 소스 라이선스…**에서 볼 수 있습니다.
 
@@ -97,4 +97,4 @@ Do not open public issues for security problems; email [support@paldyn.com](mail
 
 ### Product terms
 
-QueryBase is free for personal and business use. Installing or using it means accepting the [End User License Agreement](EULA.en.md), which the app also shows under **Help → License Agreement…**; if it differs from the [Korean original](EULA.ko.md), the Korean version prevails. QueryBase is proprietary software. Notices for the open source components it ships are in the app under **Help → Third-party Licenses…**.
+QueryBase is free for non-commercial use, such as personal learning and personal projects. Commercial use, including work for a company or organization and work for clients, requires a separate commercial license agreement with PALDYN ([support@paldyn.com](mailto:support@paldyn.com)). These terms apply from 4 January 2027 (item 12 of the Agreement's Effective date section); until then, business use remains free. Installing or using it means accepting the [End User License Agreement](EULA.en.md), which the app also shows under **Help → License Agreement…**; if it differs from the [Korean original](EULA.ko.md), the Korean version prevails. QueryBase is proprietary software. Notices for the open source components it ships are in the app under **Help → Third-party Licenses…**.

@@ -14,20 +14,31 @@
 4. "Your Databases" means the database servers and database files that you connect to or open with the Software, and the data in them.
 5. "Third-Party Components" means open-source software, fonts, icons and other components included in the Software in which third parties hold rights.
 6. "Feedback" means comments, suggestions, bug reports and similar input about the Software that you provide to PALDYN.
+7. "Commercial Use" means using the Software, directly or indirectly, for profit or for business or work purposes, including the uses below, but not the uses in Section 2.8.2:
+   1. use for the work of a company, institution, organization or any other person who is not an individual, including use by its members, employees or contractors;
+   2. use in providing services, development, maintenance, consulting or similar work for customers or other third parties;
+   3. use to develop, operate or manage services, products or databases for profit, including developing, operating and managing databases for work;
+   4. use by an individual for work that earns income, such as paid apps or services, websites with advertising income, or freelance work; and
+   5. providing training or services that use the Software in return for payment.
+8. "Non-Commercial Use" means any use that is not Commercial Use, namely:
+   1. an individual's use for their own learning, hobbies or personal projects that earn no income; and
+   2. a student's use for their own learning, and use for teaching and research at schools, universities and other educational institutions accredited under law.
+9. "Commercial License Agreement" means a separate written license agreement between you and PALDYN for Commercial Use.
 
 ## 3. License grant
 
-1. Subject to this Agreement, PALDYN grants you a free of charge, non-exclusive, non-transferable, non-sublicensable and revocable license to use the Software.
-2. You may use the Software for both personal and commercial purposes, including developing, operating and managing databases for work.
+1. Subject to this Agreement, PALDYN grants you a free of charge, non-exclusive, non-transferable, non-sublicensable and revocable license to use the Software for Non-Commercial Use.
+2. You may make Commercial Use of the Software only if you have entered into a Commercial License Agreement with PALDYN, and only within its scope. PALDYN may enter into a Commercial License Agreement free of charge in cases it decides, such as the work of non-profit organizations; this Agreement applies to matters not set out in a Commercial License Agreement.
 3. This license is limited to installing and using the Software, in the executable form distributed by PALDYN, on devices that you own or lawfully control. No rights in the source code are granted.
 4. All rights not expressly granted in this Agreement are reserved by PALDYN.
 
 ## 4. Free of charge
 
-1. The Software is provided free of charge for both personal and business use. PALDYN charges no fee for installing, using or updating the Software, and the Software contains no payment function or license key check.
+1. The Software is provided free of charge for Non-Commercial Use only. PALDYN charges no fee for installing, using or updating the Software for Non-Commercial Use, and the Software contains no payment function or license key check. The fees and terms of Commercial Use are set out in the Commercial License Agreement.
 2. PALDYN may introduce Paid Features in the future. If PALDYN introduces Paid Features or reduces what is offered free of charge, it will announce the change and its effective date by a notice in the Public Distribution Repository and in the update release notes at least 30 days before that date.
 3. PALDYN will not charge you unless you expressly accept separate paid terms and complete the payment process. Paid Features are governed by those separate paid terms together with this Agreement, and your statutory rights, such as the right to withdraw from a purchase, are governed by those terms and applicable law.
 4. The Software works with Your Databases as they are, through the standard means each database provides, and does not convert their data into a format of its own. Whether or not Paid Features are introduced or your license ends, you can therefore keep using Your Databases with other tools.
+5. For a Commercial License Agreement, contact PALDYN at the address in Section 17.
 
 ## 5. Restrictions
 
@@ -37,8 +48,9 @@ You must not:
 2. modify, translate or adapt the Software, or create derivative works of it;
 3. reverse engineer, decompile or disassemble the Software, or otherwise attempt to derive its source code, except to the extent that applicable law expressly permits this despite this restriction;
 4. circumvent, disable or defeat any technical protection or license-management measure of the Software, such as update signature verification, app integrity checks or paid-feature restrictions;
-5. remove or alter any copyright, license or trademark notice included in the Software; or
-6. use the Software in violation of law or in a way that infringes the rights of others.
+5. remove or alter any copyright, license or trademark notice included in the Software;
+6. use the Software in violation of law or in a way that infringes the rights of others; or
+7. make Commercial Use of the Software without a Commercial License Agreement with PALDYN, or beyond the scope of such an agreement.
 
 ## 6. Updates
 
@@ -125,7 +137,7 @@ You must not:
 
 ## 16. General
 
-1. This Agreement is the entire agreement between you and PALDYN regarding the Software and supersedes any prior agreement or representation on that subject, except that separate terms for Paid Features apply to those features.
+1. This Agreement is the entire agreement between you and PALDYN regarding the Software and supersedes any prior agreement or representation on that subject, except that separate terms for Paid Features and any Commercial License Agreement apply to those features and to that use.
 2. If any provision of this Agreement is invalid or unenforceable, the remaining provisions remain in effect.
 3. PALDYN's failure or delay in exercising a right under this Agreement is not a waiver of that right.
 4. You may not assign this Agreement or your rights under it without PALDYN's prior written consent. PALDYN may transfer its position under this Agreement in connection with a merger, business transfer or similar transaction.
@@ -152,3 +164,4 @@ For questions about this Agreement or the Software, contact:
 9. The amendments to Sections 7.3, 7.4.1, 7.4.2 and 7.4.3 and to the closing paragraph of Section 7.4 take effect on 24 November 2026.
 10. The amendments to Sections 6.2.3, 7.3, 7.4.1, 7.4.7, 7.4.8, 7.5 and 10.4 take effect on 25 November 2026.
 11. The amendments to Sections 7.4.1, 7.5 and 10.4 take effect on 1 December 2026.
+12. The amendments to Sections 2.7, 2.8, 2.9, 3.1, 3.2, 4.1, 4.5, 5.7 and 16.1 take effect on 4 January 2027. Until then, use for commercial purposes remains free of charge as before.
