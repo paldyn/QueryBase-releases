@@ -16,20 +16,31 @@ macOS·Windows·Linux용 데스크톱 데이터베이스 클라이언트입니�
 | macOS Intel         | [QueryBase-mac-x64.dmg](https://github.com/paldyn/QueryBase-releases/releases/latest/download/QueryBase-mac-x64.dmg)     |
 | Windows x64         | [QueryBase-win-x64.exe](https://github.com/paldyn/QueryBase-releases/releases/latest/download/QueryBase-win-x64.exe)                 |
 | Windows arm64       | [QueryBase-win-arm64.exe](https://github.com/paldyn/QueryBase-releases/releases/latest/download/QueryBase-win-arm64.exe)             |
-| Linux x64 (x86_64)  | [QueryBase-linux-x86_64.AppImage](https://github.com/paldyn/QueryBase-releases/releases/latest/download/QueryBase-linux-x86_64.AppImage) |
-| Linux arm64         | [QueryBase-linux-arm64.AppImage](https://github.com/paldyn/QueryBase-releases/releases/latest/download/QueryBase-linux-arm64.AppImage)   |
+| Linux x64 (AppImage · 자동 업데이트) | [QueryBase-linux-x86_64.AppImage](https://github.com/paldyn/QueryBase-releases/releases/latest/download/QueryBase-linux-x86_64.AppImage) |
+| Linux x64 (Ubuntu · Debian `.deb`) | [QueryBase-linux-amd64.deb](https://github.com/paldyn/QueryBase-releases/releases/latest/download/QueryBase-linux-amd64.deb) |
+| Linux x64 (Fedora · RHEL `.rpm`) | [QueryBase-linux-x86_64.rpm](https://github.com/paldyn/QueryBase-releases/releases/latest/download/QueryBase-linux-x86_64.rpm) |
+| Linux x64 (포터블 `.tar.gz`) | [QueryBase-linux-x64.tar.gz](https://github.com/paldyn/QueryBase-releases/releases/latest/download/QueryBase-linux-x64.tar.gz) |
+| Linux arm64 (AppImage · 자동 업데이트) | [QueryBase-linux-arm64.AppImage](https://github.com/paldyn/QueryBase-releases/releases/latest/download/QueryBase-linux-arm64.AppImage) |
+| Linux arm64 (Ubuntu · Debian `.deb`) | [QueryBase-linux-arm64.deb](https://github.com/paldyn/QueryBase-releases/releases/latest/download/QueryBase-linux-arm64.deb) |
+| Linux arm64 (Fedora · RHEL `.rpm`) | [QueryBase-linux-aarch64.rpm](https://github.com/paldyn/QueryBase-releases/releases/latest/download/QueryBase-linux-aarch64.rpm) |
+| Linux arm64 (포터블 `.tar.gz`) | [QueryBase-linux-arm64.tar.gz](https://github.com/paldyn/QueryBase-releases/releases/latest/download/QueryBase-linux-arm64.tar.gz) |
 
 이전 버전과 버전별 릴리스 노트는 [Releases](https://github.com/paldyn/QueryBase-releases/releases)에 있습니다.
 
 - macOS: DMG를 열고 QueryBase를 응용 프로그램 폴더로 끌어다 놓습니다.
 - Windows: 설치 프로그램에서 현재 사용자 또는 모든 사용자 설치와 설치 폴더를 고릅니다. 설치 파일은 Authenticode 코드 서명을 하지 않으므로, 처음 실행하면 Microsoft Defender SmartScreen이 **Windows의 PC 보호** 창을 띄웁니다. **추가 정보 → 실행**을 누르면 설치가 시작됩니다. 모든 사용자 설치를 고르면 사용자 계정 컨트롤 창에 게시자가 알 수 없음으로 표시됩니다. Smart App Control을 켠 Windows 11에서는 이 선택지 없이 막힐 수 있습니다.
-- Linux: 내려받은 AppImage에 실행 권한을 주고(`chmod +x QueryBase-linux-*.AppImage`) 실행합니다. 정적 런타임을 사용해 별도 `libfuse2` 설치가 필요 없으며, FUSE를 쓸 수 없는 환경에서는 `APPIMAGE_EXTRACT_AND_RUN=1`로 실행합니다.
+- Linux:
+  - 한 줄 설치(권장 · 아이콘·`querybase://` 등록 및 자동 업데이트): `curl -fsSL https://paldyn.com/querybase/install.sh | sh`
+  - Ubuntu / Debian: `sudo apt install ./QueryBase-linux-*.deb`
+  - Fedora / RHEL / openSUSE: `sudo dnf install ./QueryBase-linux-*.rpm`
+  - AppImage: 실행 권한을 주고(`chmod +x QueryBase-linux-*.AppImage`) 실행합니다. 정적 런타임을 사용해 별도 `libfuse2` 설치가 필요 없으며, FUSE를 쓸 수 없는 환경에서는 `APPIMAGE_EXTRACT_AND_RUN=1`로 실행합니다.
+  - `.tar.gz`: 압축을 풀어(`tar -xzf QueryBase-linux-*.tar.gz`) `sudo` 권한 없이 바로 실행할 수 있습니다.
 
 ## 시스템 요구 사항
 
 - macOS 13 이상(Apple silicon, Intel)
 - Windows 10 이상(x64, arm64)
-- Linux(x86_64, arm64 AppImage)
+- Linux(x86_64, arm64 — `.deb`, `.rpm`, `.AppImage`, `.tar.gz`)
 - 데이터베이스 연결에는 별도 클라이언트가 필요 없습니다(Oracle Thin 및 10g/11g 내장 JDBC 지원).
 
 ## 자동 업데이트
@@ -79,13 +90,13 @@ QueryBase is a desktop database client for macOS, Windows and Linux. This reposi
 
 ### Download
 
-The links in the [download table](#다운로드) above always serve the newest version: `QueryBase-mac-arm64.dmg` (Apple silicon), `QueryBase-mac-x64.dmg` (Intel), `QueryBase-win-x64.exe`, `QueryBase-win-arm64.exe`, `QueryBase-linux-x86_64.AppImage` and `QueryBase-linux-arm64.AppImage`. Older versions and release notes are on the [Releases](https://github.com/paldyn/QueryBase-releases/releases) page.
+The links in the [download table](#다운로드) above always serve the newest version: `QueryBase-mac-arm64.dmg` (Apple silicon), `QueryBase-mac-x64.dmg` (Intel), `QueryBase-win-x64.exe`, `QueryBase-win-arm64.exe`, and Linux builds (`.AppImage`, `.deb`, `.rpm`, `.tar.gz` for both x64 and ARM64). Older versions and release notes are on the [Releases](https://github.com/paldyn/QueryBase-releases/releases) page.
 
-The Windows installers are not Authenticode code-signed. On first run, Microsoft Defender SmartScreen shows **Windows protected your PC**; choose **More info → Run anyway** to start the installer. An all-users installation shows an unknown publisher in the User Account Control prompt. With Smart App Control on, Windows 11 can block it without that choice. On Linux, mark the AppImage executable (`chmod +x`) and run it directly; environments without FUSE can run it with `APPIMAGE_EXTRACT_AND_RUN=1`.
+The Windows installers are not Authenticode code-signed. On first run, Microsoft Defender SmartScreen shows **Windows protected your PC**; choose **More info → Run anyway** to start the installer. An all-users installation shows an unknown publisher in the User Account Control prompt. With Smart App Control on, Windows 11 can block it without that choice. On Linux, run `curl -fsSL https://paldyn.com/querybase/install.sh | sh` for one-line installation (with launcher icon and auto-updates), install `.deb` (`sudo apt install ./QueryBase-linux-*.deb`) or `.rpm` (`sudo dnf install ./QueryBase-linux-*.rpm`), extract `.tar.gz`, or run the AppImage directly (`chmod +x`; `APPIMAGE_EXTRACT_AND_RUN=1` without FUSE).
 
 ### Requirements
 
-macOS 13 or later; Windows 10 or later (x64, arm64); Linux (x86_64, arm64 AppImage). No separate database client is needed.
+macOS 13 or later; Windows 10 or later (x64, arm64); Linux (x86_64, arm64 — `.deb`, `.rpm`, `.AppImage`, `.tar.gz`). No separate database client is needed.
 
 ### Updates
 
